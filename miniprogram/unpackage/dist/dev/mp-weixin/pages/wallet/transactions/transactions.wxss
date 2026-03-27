@@ -1,0 +1,139 @@
+
+.container.data-v-3b3abb32 {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+/* 筛选区域 */
+.filter-section.data-v-3b3abb32 {
+  background-color: #ffffff;
+  padding: 20rpx 0;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.filter-scroll.data-v-3b3abb32 {
+  white-space: nowrap;
+}
+.filter-list.data-v-3b3abb32 {
+  display: inline-flex;
+  padding: 0 20rpx;
+  gap: 20rpx;
+}
+.filter-item.data-v-3b3abb32 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16rpx 32rpx;
+  background-color: #f5f5f5;
+  border-radius: 30rpx;
+  font-size: 26rpx;
+  color: #666666;
+  transition: all 0.2s;
+}
+.filter-item.active.data-v-3b3abb32 {
+  background-color: #007AFF;
+  color: #ffffff;
+}
+
+/* 交易列表 */
+.transaction-section.data-v-3b3abb32 {
+  padding: 20rpx;
+}
+.transaction-item.data-v-3b3abb32 {
+  display: flex;
+  background-color: #ffffff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-bottom: 16rpx;
+}
+.trans-icon.data-v-3b3abb32 {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20rpx;
+  flex-shrink: 0;
+}
+.icon-text.data-v-3b3abb32 {
+  font-size: 36rpx;
+}
+.trans-info.data-v-3b3abb32 {
+  flex: 1;
+  min-width: 0;
+}
+.trans-header.data-v-3b3abb32 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10rpx;
+}
+.trans-type.data-v-3b3abb32 {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #333333;
+}
+.trans-amount.data-v-3b3abb32 {
+  font-size: 32rpx;
+  font-weight: bold;
+}
+.amount-positive.data-v-3b3abb32 {
+  color: #4caf50;
+}
+.amount-negative.data-v-3b3abb32 {
+  color: #f44336;
+}
+.trans-detail.data-v-3b3abb32 {
+  margin-bottom: 10rpx;
+}
+.trans-desc.data-v-3b3abb32 {
+  font-size: 26rpx;
+  color: #666666;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.trans-footer.data-v-3b3abb32 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.trans-time.data-v-3b3abb32 {
+  font-size: 24rpx;
+  color: #999999;
+}
+.trans-balance.data-v-3b3abb32 {
+  font-size: 24rpx;
+  color: #999999;
+}
+
+/* 加载更多 */
+.load-more.data-v-3b3abb32 {
+  padding: 30rpx;
+  text-align: center;
+}
+.load-text.data-v-3b3abb32 {
+  font-size: 26rpx;
+  color: #999999;
+}
+
+/* 空状态 */
+.empty-state.data-v-3b3abb32 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100rpx 0;
+}
+.empty-icon.data-v-3b3abb32 {
+  font-size: 80rpx;
+  margin-bottom: 20rpx;
+}
+.empty-text.data-v-3b3abb32 {
+  font-size: 28rpx;
+  color: #999999;
+}
+

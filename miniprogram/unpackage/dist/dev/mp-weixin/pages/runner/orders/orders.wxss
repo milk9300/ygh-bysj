@@ -1,0 +1,324 @@
+
+.container.data-v-cdecbeae {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #f5f5f5;
+}
+
+/* 状态筛选 Tab */
+.tabs-wrapper.data-v-cdecbeae {
+  background-color: #ffffff;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+.tabs-scroll.data-v-cdecbeae {
+  white-space: nowrap;
+}
+.tabs.data-v-cdecbeae {
+  display: inline-flex;
+  padding: 0 10rpx;
+}
+.tab-item.data-v-cdecbeae {
+  position: relative;
+  padding: 24rpx 24rpx;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+}
+.tab-text.data-v-cdecbeae {
+  font-size: 28rpx;
+  color: #666666;
+}
+.tab-item.active .tab-text.data-v-cdecbeae {
+  color: #007AFF;
+  font-weight: 500;
+}
+.tab-badge.data-v-cdecbeae {
+  position: absolute;
+  top: 12rpx;
+  right: 8rpx;
+  min-width: 32rpx;
+  height: 32rpx;
+  padding: 0 8rpx;
+  background-color: #f44336;
+  color: #ffffff;
+  font-size: 20rpx;
+  border-radius: 16rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tab-indicator.data-v-cdecbeae {
+  position: absolute;
+  bottom: 8rpx;
+  width: 40rpx;
+  height: 4rpx;
+  background-color: #007AFF;
+  border-radius: 2rpx;
+}
+
+/* 订单列表 */
+.order-list.data-v-cdecbeae {
+  flex: 1;
+  padding: 20rpx;
+}
+
+/* 订单卡片 */
+.order-card.data-v-cdecbeae {
+  background-color: #ffffff;
+  border-radius: 16rpx;
+  margin-bottom: 20rpx;
+  overflow: hidden;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+.card-header.data-v-cdecbeae {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 24rpx;
+  border-bottom: 1rpx solid #f5f5f5;
+}
+.order-info.data-v-cdecbeae {
+  display: flex;
+  flex-direction: column;
+}
+.order-id.data-v-cdecbeae {
+  font-size: 26rpx;
+  color: #333333;
+  font-weight: 500;
+}
+.order-time.data-v-cdecbeae {
+  font-size: 24rpx;
+  color: #999999;
+  margin-top: 4rpx;
+}
+.order-status.data-v-cdecbeae {
+  font-size: 24rpx;
+  padding: 8rpx 16rpx;
+  border-radius: 20rpx;
+}
+.order-status.status-1.data-v-cdecbeae {
+  background-color: #e3f2fd;
+  color: #2196f3;
+}
+.order-status.status-2.data-v-cdecbeae {
+  background-color: #fff3e0;
+  color: #ff9800;
+}
+.order-status.status-3.data-v-cdecbeae {
+  background-color: #e8f5e9;
+  color: #4caf50;
+}
+.order-status.status-4.data-v-cdecbeae {
+  background-color: #f5f5f5;
+  color: #666666;
+}
+.order-status.status-6.data-v-cdecbeae {
+  background-color: #fce4ec;
+  color: #e91e63;
+}
+.card-content.data-v-cdecbeae {
+  padding: 20rpx 24rpx;
+}
+
+/* 配送信息 */
+.delivery-info.data-v-cdecbeae {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+.location-item.data-v-cdecbeae {
+  display: flex;
+  align-items: flex-start;
+  flex: 1;
+}
+.location-icon.data-v-cdecbeae {
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: 8rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22rpx;
+  color: #ffffff;
+  margin-right: 12rpx;
+  flex-shrink: 0;
+}
+.location-icon.from.data-v-cdecbeae {
+  background-color: #007AFF;
+}
+.location-icon.to.data-v-cdecbeae {
+  background-color: #4caf50;
+}
+.location-text.data-v-cdecbeae {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.location-name.data-v-cdecbeae {
+  font-size: 28rpx;
+  color: #333333;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.location-detail.data-v-cdecbeae {
+  font-size: 24rpx;
+  color: #666666;
+  margin-top: 4rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.location-arrow.data-v-cdecbeae {
+  font-size: 28rpx;
+  color: #cccccc;
+  margin: 0 16rpx;
+  flex-shrink: 0;
+}
+
+/* 快递信息 */
+.package-info.data-v-cdecbeae {
+  display: flex;
+  gap: 30rpx;
+  padding: 16rpx 20rpx;
+  background-color: #f8f9fa;
+  border-radius: 8rpx;
+}
+.info-item.data-v-cdecbeae {
+  display: flex;
+  align-items: center;
+}
+.info-label.data-v-cdecbeae {
+  font-size: 26rpx;
+  color: #666666;
+  margin-right: 8rpx;
+}
+.info-value.data-v-cdecbeae {
+  font-size: 26rpx;
+  color: #333333;
+}
+.info-value.highlight.data-v-cdecbeae {
+  color: #007AFF;
+  font-weight: bold;
+}
+
+/* 备注 */
+.remark-info.data-v-cdecbeae {
+  display: flex;
+  margin-top: 16rpx;
+  padding: 12rpx 16rpx;
+  background-color: #fffde7;
+  border-radius: 8rpx;
+}
+.remark-label.data-v-cdecbeae {
+  font-size: 24rpx;
+  color: #ff9800;
+  flex-shrink: 0;
+}
+.remark-text.data-v-cdecbeae {
+  font-size: 24rpx;
+  color: #666666;
+  flex: 1;
+}
+
+/* 卡片底部 */
+.card-footer.data-v-cdecbeae {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 24rpx;
+  border-top: 1rpx solid #f5f5f5;
+  background-color: #fafafa;
+}
+.commission-info.data-v-cdecbeae {
+  display: flex;
+  align-items: baseline;
+}
+.commission-label.data-v-cdecbeae {
+  font-size: 24rpx;
+  color: #999999;
+  margin-right: 8rpx;
+}
+.commission-value.data-v-cdecbeae {
+  font-size: 32rpx;
+  color: #f44336;
+  font-weight: bold;
+}
+.action-btns.data-v-cdecbeae {
+  display: flex;
+  gap: 16rpx;
+}
+.action-btn.data-v-cdecbeae {
+  padding: 14rpx 28rpx;
+  font-size: 26rpx;
+  border-radius: 30rpx;
+  border: none;
+  line-height: 1.5;
+}
+.action-btn.primary.data-v-cdecbeae {
+  background-color: #007AFF;
+  color: #ffffff;
+}
+.action-btn.agree.data-v-cdecbeae {
+  background-color: #4caf50;
+  color: #ffffff;
+}
+.action-btn.reject.data-v-cdecbeae {
+  background-color: #ffffff;
+  color: #f44336;
+  border: 1rpx solid #f44336;
+}
+.action-btn.contact.data-v-cdecbeae {
+  background-color: #f5f5f5;
+  color: #666666;
+}
+
+/* 加载状态 */
+.loading-wrapper.data-v-cdecbeae {
+  display: flex;
+  justify-content: center;
+  padding: 30rpx;
+}
+.loading-text.data-v-cdecbeae {
+  font-size: 26rpx;
+  color: #999999;
+}
+
+/* 没有更多 */
+.no-more.data-v-cdecbeae {
+  display: flex;
+  justify-content: center;
+  padding: 30rpx;
+}
+.no-more text.data-v-cdecbeae {
+  font-size: 26rpx;
+  color: #cccccc;
+}
+
+/* 空状态 */
+.empty-state.data-v-cdecbeae {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100rpx 0;
+}
+.empty-icon.data-v-cdecbeae {
+  font-size: 100rpx;
+  margin-bottom: 30rpx;
+}
+.empty-text.data-v-cdecbeae {
+  font-size: 30rpx;
+  color: #999999;
+  margin-bottom: 40rpx;
+}
+.empty-btn.data-v-cdecbeae {
+  padding: 20rpx 60rpx;
+  background-color: #007AFF;
+  color: #ffffff;
+  font-size: 28rpx;
+  border-radius: 40rpx;
+  border: none;
+}
+

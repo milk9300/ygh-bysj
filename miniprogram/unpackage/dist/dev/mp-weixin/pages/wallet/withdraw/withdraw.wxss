@@ -1,0 +1,148 @@
+
+.container.data-v-37ea4ed2 {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding-bottom: 200rpx;
+}
+
+/* 可提现金额 */
+.balance-section.data-v-37ea4ed2 {
+  background: linear-gradient(135deg, #4caf50 0%, #2e7d32 100%);
+  padding: 50rpx 40rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #ffffff;
+}
+.balance-label.data-v-37ea4ed2 {
+  font-size: 28rpx;
+  opacity: 0.9;
+  margin-bottom: 10rpx;
+}
+.balance-value.data-v-37ea4ed2 {
+  font-size: 56rpx;
+  font-weight: bold;
+  margin-bottom: 10rpx;
+}
+.balance-tip.data-v-37ea4ed2 {
+  font-size: 24rpx;
+  opacity: 0.8;
+}
+
+/* 提现金额输入 */
+.amount-section.data-v-37ea4ed2 {
+  background-color: #ffffff;
+  margin-top: 20rpx;
+  padding: 30rpx;
+}
+.section-title.data-v-37ea4ed2 {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 20rpx;
+}
+.amount-input-wrapper.data-v-37ea4ed2 {
+  display: flex;
+  align-items: center;
+  background-color: #f5f5f5;
+  border-radius: 12rpx;
+  padding: 0 20rpx;
+  height: 100rpx;
+}
+.currency-symbol.data-v-37ea4ed2 {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-right: 10rpx;
+}
+.amount-input.data-v-37ea4ed2 {
+  flex: 1;
+  font-size: 36rpx;
+  color: #333333;
+}
+.withdraw-all.data-v-37ea4ed2 {
+  font-size: 26rpx;
+  color: #007AFF;
+  padding: 10rpx 20rpx;
+}
+.input-tip.data-v-37ea4ed2 {
+  font-size: 24rpx;
+  color: #999999;
+  margin-top: 16rpx;
+  display: block;
+}
+
+/* 提现说明 */
+.notice-section.data-v-37ea4ed2 {
+  background-color: #ffffff;
+  margin-top: 20rpx;
+  padding: 30rpx;
+}
+.notice-list.data-v-37ea4ed2 {
+  /* 说明列表 */
+}
+.notice-item.data-v-37ea4ed2 {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 16rpx;
+}
+.notice-item.data-v-37ea4ed2:last-child {
+  margin-bottom: 0;
+}
+.notice-dot.data-v-37ea4ed2 {
+  color: #4caf50;
+  margin-right: 10rpx;
+  font-size: 24rpx;
+}
+.notice-text.data-v-37ea4ed2 {
+  font-size: 26rpx;
+  color: #666666;
+  line-height: 1.5;
+}
+
+/* 提交区域 */
+.submit-section.data-v-37ea4ed2 {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #ffffff;
+  padding: 20rpx 30rpx;
+  padding-bottom: calc(20rpx + env(safe-area-inset-bottom));
+  box-shadow: 0 -2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+.withdraw-summary.data-v-37ea4ed2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20rpx;
+}
+.summary-label.data-v-37ea4ed2 {
+  font-size: 28rpx;
+  color: #666666;
+}
+.summary-value.data-v-37ea4ed2 {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #4caf50;
+}
+.submit-btn.data-v-37ea4ed2 {
+  width: 100%;
+  height: 90rpx;
+  background-color: #4caf50;
+  color: #ffffff;
+  font-size: 32rpx;
+  font-weight: bold;
+  border-radius: 45rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+}
+.submit-btn.disabled.data-v-37ea4ed2 {
+  background-color: #cccccc;
+}
+.submit-btn.data-v-37ea4ed2::after {
+  border: none;
+}
+

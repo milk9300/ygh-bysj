@@ -1,0 +1,15 @@
+/.kiro
+/.vscode
+
+# admin-web
+/node_modules
+/dist
+
+# backend
+.pytest_cache
+__pycache__
+venv
+
+# miniprogram
+.hbuilderx
+/unpackage

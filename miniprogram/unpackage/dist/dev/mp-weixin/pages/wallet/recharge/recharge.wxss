@@ -1,0 +1,173 @@
+
+.container.data-v-1854bf72 {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding-bottom: 200rpx;
+}
+
+/* 当前余额 */
+.balance-section.data-v-1854bf72 {
+  background-color: #ffffff;
+  padding: 40rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.balance-label.data-v-1854bf72 {
+  font-size: 28rpx;
+  color: #999999;
+  margin-bottom: 10rpx;
+}
+.balance-value.data-v-1854bf72 {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #333333;
+}
+
+/* 金额选择 */
+.amount-section.data-v-1854bf72 {
+  background-color: #ffffff;
+  margin-top: 20rpx;
+  padding: 30rpx;
+}
+.section-title.data-v-1854bf72 {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 20rpx;
+}
+.amount-grid.data-v-1854bf72 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20rpx;
+}
+.amount-item.data-v-1854bf72 {
+  width: calc(33.33% - 14rpx);
+  height: 100rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f5f5f5;
+  border-radius: 12rpx;
+  border: 2rpx solid transparent;
+  transition: all 0.2s;
+}
+.amount-item.active.data-v-1854bf72 {
+  background-color: #e6f2ff;
+  border-color: #007AFF;
+}
+.amount-value.data-v-1854bf72 {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333333;
+}
+.amount-item.active .amount-value.data-v-1854bf72 {
+  color: #007AFF;
+}
+
+/* 自定义金额 */
+.custom-section.data-v-1854bf72 {
+  background-color: #ffffff;
+  margin-top: 20rpx;
+  padding: 30rpx;
+}
+.custom-input-wrapper.data-v-1854bf72 {
+  display: flex;
+  align-items: center;
+  background-color: #f5f5f5;
+  border-radius: 12rpx;
+  padding: 0 20rpx;
+  height: 90rpx;
+}
+.currency-symbol.data-v-1854bf72 {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-right: 10rpx;
+}
+.custom-input.data-v-1854bf72 {
+  flex: 1;
+  font-size: 32rpx;
+  color: #333333;
+}
+.input-tip.data-v-1854bf72 {
+  font-size: 24rpx;
+  color: #999999;
+  margin-top: 16rpx;
+  display: block;
+}
+
+/* 充值说明 */
+.notice-section.data-v-1854bf72 {
+  background-color: #ffffff;
+  margin-top: 20rpx;
+  padding: 30rpx;
+}
+.notice-list.data-v-1854bf72 {
+  /* 说明列表 */
+}
+.notice-item.data-v-1854bf72 {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 16rpx;
+}
+.notice-item.data-v-1854bf72:last-child {
+  margin-bottom: 0;
+}
+.notice-dot.data-v-1854bf72 {
+  color: #007AFF;
+  margin-right: 10rpx;
+  font-size: 24rpx;
+}
+.notice-text.data-v-1854bf72 {
+  font-size: 26rpx;
+  color: #666666;
+  line-height: 1.5;
+}
+
+/* 提交区域 */
+.submit-section.data-v-1854bf72 {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #ffffff;
+  padding: 20rpx 30rpx;
+  padding-bottom: calc(20rpx + env(safe-area-inset-bottom));
+  box-shadow: 0 -2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+.recharge-summary.data-v-1854bf72 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20rpx;
+}
+.summary-label.data-v-1854bf72 {
+  font-size: 28rpx;
+  color: #666666;
+}
+.summary-value.data-v-1854bf72 {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #007AFF;
+}
+.submit-btn.data-v-1854bf72 {
+  width: 100%;
+  height: 90rpx;
+  background-color: #007AFF;
+  color: #ffffff;
+  font-size: 32rpx;
+  font-weight: bold;
+  border-radius: 45rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+}
+.submit-btn.disabled.data-v-1854bf72 {
+  background-color: #cccccc;
+}
+.submit-btn.data-v-1854bf72::after {
+  border: none;
+}
+

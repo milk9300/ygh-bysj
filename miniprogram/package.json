@@ -1,0 +1,23 @@
+{
+  "name": "campus-express-miniprogram",
+  "version": "1.0.0",
+  "description": "校园快递代取平台小程序端",
+  "main": "main.js",
+  "scripts": {
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:mp-weixin": "uni build -p mp-weixin"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "^2.0.2-3081220230817001",
+    "@dcloudio/uni-app-plus": "^2.0.2-3081220230817001",
+    "@dcloudio/uni-h5": "^2.0.2-3081220230817001",
+    "@dcloudio/uni-mp-weixin": "^2.0.2-3081220230817001",
+    "@dcloudio/uni-stat": "^2.0.2-3081220230817001",
+    "vue": "^2.6.14"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-cli-shared": "^2.0.2-3081220230817001",
+    "@dcloudio/vite-plugin-uni": "^2.0.2-3081220230817001",
+    "vite": "^4.4.9"
+  }
+}

@@ -1,0 +1,293 @@
+
+.container.data-v-1742e285 {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding-bottom: 120rpx;
+}
+
+/* 表单区域 */
+.form-section.data-v-1742e285 {
+  background-color: #ffffff;
+  margin: 20rpx;
+  border-radius: 16rpx;
+  padding: 10rpx 30rpx;
+}
+.form-item.data-v-1742e285 {
+  padding: 24rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+.form-item.data-v-1742e285:last-child {
+  border-bottom: none;
+}
+.form-label.data-v-1742e285 {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16rpx;
+}
+.label-text.data-v-1742e285 {
+  font-size: 28rpx;
+  color: #333333;
+  font-weight: 500;
+}
+.required.data-v-1742e285 {
+  color: #f44336;
+  margin-left: 8rpx;
+}
+.optional.data-v-1742e285 {
+  color: #999999;
+  font-size: 24rpx;
+  margin-left: 8rpx;
+}
+.form-input.data-v-1742e285 {
+  width: 100%;
+  height: 80rpx;
+  background-color: #f8f8f8;
+  border-radius: 8rpx;
+  padding: 0 20rpx;
+  font-size: 28rpx;
+  color: #333333;
+  box-sizing: border-box;
+}
+.form-textarea.data-v-1742e285 {
+  width: 100%;
+  height: 160rpx;
+  background-color: #f8f8f8;
+  border-radius: 8rpx;
+  padding: 20rpx;
+  font-size: 28rpx;
+  color: #333333;
+  box-sizing: border-box;
+}
+.picker-wrapper.data-v-1742e285 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80rpx;
+  background-color: #f8f8f8;
+  border-radius: 8rpx;
+  padding: 0 20rpx;
+}
+.picker-text.data-v-1742e285 {
+  font-size: 28rpx;
+  color: #333333;
+}
+.picker-text.placeholder.data-v-1742e285 {
+  color: #999999;
+}
+.picker-arrow.data-v-1742e285 {
+  font-size: 24rpx;
+  color: #999999;
+}
+.form-hint.data-v-1742e285 {
+  display: flex;
+  align-items: center;
+  margin-top: 12rpx;
+  padding: 12rpx 16rpx;
+  background-color: #f0f7ff;
+  border-radius: 8rpx;
+}
+.hint-icon.data-v-1742e285 {
+  font-size: 24rpx;
+  margin-right: 8rpx;
+}
+.hint-text.data-v-1742e285 {
+  font-size: 24rpx;
+  color: #666666;
+}
+
+/* 包裹类型选择 */
+.package-section.data-v-1742e285 {
+  background-color: #ffffff;
+  margin: 20rpx;
+  border-radius: 16rpx;
+  padding: 24rpx 30rpx;
+}
+.section-title.data-v-1742e285 {
+  font-size: 28rpx;
+  font-weight: 500;
+  color: #333333;
+  margin-bottom: 20rpx;
+}
+.package-options.data-v-1742e285 {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+.package-item.data-v-1742e285 {
+  display: flex;
+  align-items: center;
+  padding: 24rpx;
+  background-color: #f8f8f8;
+  border-radius: 12rpx;
+  border: 2rpx solid transparent;
+  transition: all 0.2s;
+}
+.package-item.active.data-v-1742e285 {
+  background-color: #e6f3ff;
+  border-color: #007AFF;
+}
+.package-icon.data-v-1742e285 {
+  font-size: 40rpx;
+  margin-right: 20rpx;
+}
+.package-info.data-v-1742e285 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.package-name.data-v-1742e285 {
+  font-size: 28rpx;
+  color: #333333;
+  font-weight: 500;
+}
+.package-price.data-v-1742e285 {
+  font-size: 24rpx;
+  color: #666666;
+  margin-top: 4rpx;
+}
+.package-check.data-v-1742e285 {
+  width: 40rpx;
+  height: 40rpx;
+  background-color: #007AFF;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24rpx;
+}
+
+/* 自定义价格 */
+.custom-price-section.data-v-1742e285 {
+  margin-top: 24rpx;
+  padding-top: 24rpx;
+  border-top: 1rpx solid #f0f0f0;
+}
+.price-input-wrapper.data-v-1742e285 {
+  display: flex;
+  align-items: center;
+  height: 80rpx;
+  background-color: #f8f8f8;
+  border-radius: 8rpx;
+  padding: 0 20rpx;
+}
+.price-symbol.data-v-1742e285 {
+  font-size: 32rpx;
+  color: #333333;
+  font-weight: 500;
+  margin-right: 8rpx;
+}
+.price-input.data-v-1742e285 {
+  flex: 1;
+  height: 80rpx;
+  font-size: 32rpx;
+  color: #333333;
+  text-align: center;
+}
+.price-unit.data-v-1742e285 {
+  font-size: 28rpx;
+  color: #666666;
+  margin-left: 8rpx;
+}
+.price-hint.data-v-1742e285 {
+  font-size: 24rpx;
+  color: #999999;
+  margin-top: 12rpx;
+}
+
+/* 价格展示 */
+.price-section.data-v-1742e285 {
+  background-color: #ffffff;
+  margin: 20rpx;
+  border-radius: 16rpx;
+  padding: 24rpx 30rpx;
+}
+.price-row.data-v-1742e285 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12rpx 0;
+}
+.price-row.total.data-v-1742e285 {
+  padding-top: 16rpx;
+}
+.price-label.data-v-1742e285 {
+  font-size: 28rpx;
+  color: #666666;
+}
+.price-row.total .price-label.data-v-1742e285 {
+  font-size: 30rpx;
+  color: #333333;
+  font-weight: 500;
+}
+.price-value.data-v-1742e285 {
+  font-size: 28rpx;
+  color: #333333;
+}
+.price-value.commission.data-v-1742e285 {
+  color: #ff9800;
+}
+.price-row.total .price-value.data-v-1742e285 {
+  font-size: 36rpx;
+  color: #f44336;
+  font-weight: bold;
+}
+.price-divider.data-v-1742e285 {
+  height: 1rpx;
+  background-color: #f0f0f0;
+  margin: 8rpx 0;
+}
+.balance-info.data-v-1742e285 {
+  display: flex;
+  align-items: center;
+  margin-top: 16rpx;
+  padding-top: 16rpx;
+  border-top: 1rpx dashed #e0e0e0;
+}
+.balance-label.data-v-1742e285 {
+  font-size: 26rpx;
+  color: #999999;
+}
+.balance-value.data-v-1742e285 {
+  font-size: 26rpx;
+  color: #333333;
+}
+.balance-value.insufficient.data-v-1742e285 {
+  color: #f44336;
+}
+.recharge-link.data-v-1742e285 {
+  font-size: 26rpx;
+  color: #007AFF;
+  margin-left: 16rpx;
+}
+
+/* 提交按钮 */
+.submit-section.data-v-1742e285 {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20rpx 30rpx;
+  padding-bottom: calc(20rpx + env(safe-area-inset-bottom));
+  background-color: #ffffff;
+  box-shadow: 0 -2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+.submit-btn.data-v-1742e285 {
+  width: 100%;
+  height: 96rpx;
+  background-color: #007AFF;
+  color: #ffffff;
+  font-size: 34rpx;
+  border-radius: 48rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+}
+.submit-btn.data-v-1742e285:active {
+  background-color: #0062cc;
+}
+.submit-btn[disabled].data-v-1742e285 {
+  background-color: #b3d4fc;
+}
+

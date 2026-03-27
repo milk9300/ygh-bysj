@@ -1,0 +1,123 @@
+
+.container.data-v-0eae5a40 {
+  min-height: 100vh;
+  background-color: #f5f7fa;
+  padding: 30rpx;
+}
+.header.data-v-0eae5a40 {
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+.title.data-v-0eae5a40 {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #333;
+  display: block;
+}
+.subtitle.data-v-0eae5a40 {
+  font-size: 26rpx;
+  color: #999;
+  margin-top: 10rpx;
+  display: block;
+}
+.status-card.data-v-0eae5a40 {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  display: flex;
+  align-items: center;
+  margin-bottom: 30rpx;
+}
+.status-icon.data-v-0eae5a40 {
+  font-size: 60rpx;
+  margin-right: 24rpx;
+}
+.status-info.data-v-0eae5a40 {
+  flex: 1;
+}
+.status-title.data-v-0eae5a40 {
+  font-size: 32rpx;
+  font-weight: 500;
+  color: #333;
+  display: block;
+}
+.status-desc.data-v-0eae5a40 {
+  font-size: 24rpx;
+  color: #999;
+  margin-top: 8rpx;
+  display: block;
+}
+.face-preview.data-v-0eae5a40 {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 30rpx;
+  text-align: center;
+}
+.face-image.data-v-0eae5a40 {
+  width: 300rpx;
+  height: 300rpx;
+  border-radius: 16rpx;
+}
+.preview-tip.data-v-0eae5a40 {
+  font-size: 24rpx;
+  color: #007AFF;
+  margin-top: 16rpx;
+  display: block;
+}
+.action-section.data-v-0eae5a40 {
+  margin-bottom: 40rpx;
+}
+.action-btn.data-v-0eae5a40 {
+  width: 100%;
+  height: 88rpx;
+  border-radius: 44rpx;
+  font-size: 32rpx;
+  margin-bottom: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.action-btn.primary.data-v-0eae5a40 {
+  background: #007AFF;
+  color: #fff;
+}
+.action-btn.confirm.data-v-0eae5a40 {
+  background: #07c160;
+  color: #fff;
+}
+.action-btn.danger.data-v-0eae5a40 {
+  background: #fff;
+  color: #f44336;
+  border: 2rpx solid #f44336;
+}
+.action-btn.cancel.data-v-0eae5a40 {
+  background: #fff;
+  color: #666;
+  border: 2rpx solid #ddd;
+}
+.action-btn[disabled].data-v-0eae5a40 {
+  opacity: 0.6;
+}
+.tips-section.data-v-0eae5a40 {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+}
+.tips-title.data-v-0eae5a40 {
+  font-size: 28rpx;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 20rpx;
+  display: block;
+}
+.tips-list.data-v-0eae5a40 {
+  display: flex;
+  flex-direction: column;
+}
+.tip-item.data-v-0eae5a40 {
+  font-size: 24rpx;
+  color: #666;
+  line-height: 40rpx;
+}
+
